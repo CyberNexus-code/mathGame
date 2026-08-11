@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\shane\\Projects\\consoleApps\\mathgame\\mathgame.csproj": {}
+    "C:\\Users\\shane\\Projects\\mathGame\\mathgame.csproj": {}
   },
   "projects": {
-    "C:\\Users\\shane\\Projects\\consoleApps\\mathgame\\mathgame.csproj": {
+    "C:\\Users\\shane\\Projects\\mathGame\\mathgame.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\shane\\Projects\\consoleApps\\mathgame\\mathgame.csproj",
+        "projectUniqueName": "C:\\Users\\shane\\Projects\\mathGame\\mathgame.csproj",
         "projectName": "mathgame",
-        "projectPath": "C:\\Users\\shane\\Projects\\consoleApps\\mathgame\\mathgame.csproj",
+        "projectPath": "C:\\Users\\shane\\Projects\\mathGame\\mathgame.csproj",
         "packagesPath": "C:\\Users\\shane\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\shane\\Projects\\consoleApps\\mathgame\\obj\\",
+        "outputPath": "C:\\Users\\shane\\Projects\\mathGame\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages",
@@ -53,6 +53,12 @@
         "net10.0": {
           "framework": "net10.0",
           "targetAlias": "net10.0",
+          "dependencies": {
+            "Spectre.Console": {
+              "target": "Package",
+              "version": "[0.57.2, )"
+            }
+          },
           "imports": [
             "net461",
             "net462",
