@@ -990,8 +990,8 @@
     },
     "mathgame/1.0.0": {
       "type": "project",
-      "path": "../mathGame/mathgame.csproj",
-      "msbuildProject": "../mathGame/mathgame.csproj"
+      "path": "../mathgame/mathgame.csproj",
+      "msbuildProject": "../mathgame/mathgame.csproj"
     }
   },
   "projectFileDependencyGroups": {
@@ -1039,8 +1039,8 @@
           "framework": "net10.0",
           "targetAlias": "net10.0",
           "projectReferences": {
-            "C:\\Users\\shane\\Projects\\mathGame\\mathGame\\mathgame.csproj": {
-              "projectPath": "C:\\Users\\shane\\Projects\\mathGame\\mathGame\\mathgame.csproj"
+            "C:\\Users\\shane\\Projects\\mathGame\\mathgame\\mathgame.csproj": {
+              "projectPath": "C:\\Users\\shane\\Projects\\mathGame\\mathgame\\mathgame.csproj"
             }
           }
         }
