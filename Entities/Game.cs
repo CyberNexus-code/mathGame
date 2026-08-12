@@ -36,45 +36,22 @@ public class Game
         return new GameResult(Score, _operation);
     }
 
-    public int CalculateAnswer(int a, int b)
-    {
-
-        return _operation switch{
-            Operation.Addition => a + b,
-            Operation.Subtraction => a - b,
-            Operation.Multiplication => a * b,
-            Operation.Division => a / b,
-            _=> throw new ArgumentOutOfRangeException()
-        };
-
-    }
+   
 
     public void AskQuestion(Random rand)
     {
+       
+        var question = new MathQuestion(_operation, rand);
 
-        var a = rand.Next(1, 100);
-        var b = rand.Next(1, 100);
-
-        while(_operation == Operation.Division && a % b != 0)
-        {
-            a = rand.Next(1, 100);
-            b = rand.Next(1, 100);
-        }
-
-        string symbol = _operation switch
-        {
-            Operation.Addition => "+",
-            Operation.Subtraction => "-",
-            Operation.Multiplication => "*",
-            Operation.Division => "/",
-            _=> throw new ArgumentOutOfRangeException()
-        };
+        int a = question.FirstNumber;
+        int b = question.SecondNumber;
+        string symbol = question.Symbol;
 
         var answer = AnsiConsole
                     .Ask<int>("What is the solution to this math problem?"
                                 + $"\n{a} {symbol} {b} =");
 
-        var calculatedAnswer = CalculateAnswer(a, b);
+        var calculatedAnswer = question.Answer;
 
         if(answer == calculatedAnswer)
         {

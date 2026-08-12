@@ -33,9 +33,6 @@ while (true)
         var game = new Game(option);
 
         gameResults.Add(game.Start());
-
-        gameResults.ForEach(x => Console.WriteLine($"Score: {x.Score}, Operation: {x.Operation}"));
-        Console.ReadKey();
     }
 
 
