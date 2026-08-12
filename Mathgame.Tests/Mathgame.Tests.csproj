@@ -19,7 +19,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\mathgame.csproj" />
+    <ProjectReference Include="..\mathGame\mathgame.csproj" />
   </ItemGroup>
 
 </Project>

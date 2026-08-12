@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "Qm6nQc3BHxg=",
+  "dgSpecHash": "IPGqc/Ff/FM=",
   "success": true,
-  "projectFilePath": "c:\\Users\\shane\\Projects\\mathGame\\Mathgame.Tests\\Mathgame.Tests.csproj",
+  "projectFilePath": "C:\\Users\\shane\\Projects\\mathGame\\Mathgame.Tests\\Mathgame.Tests.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\shane\\.nuget\\packages\\coverlet.collector\\6.0.4\\coverlet.collector.6.0.4.nupkg.sha512",
     "C:\\Users\\shane\\.nuget\\packages\\microsoft.codecoverage\\17.14.1\\microsoft.codecoverage.17.14.1.nupkg.sha512",
