@@ -7,10 +7,12 @@ public class Game
     public int Score {get; private set;}
 
     private readonly Operation _operation;
+    private readonly GameSettings _gameSettings;
 
-    public Game(Operation operation)
+    public Game(Operation operation, DifficultyLevel difficultyLevel)
     {
         _operation = operation;
+        _gameSettings = new GameSettings(difficultyLevel);
     }
 
     public GameResult Start()
@@ -20,7 +22,7 @@ public class Game
 
         var rand = new Random();
 
-        while(questionCount < 5)
+        while(questionCount < _gameSettings.QuestionCount)
         {
             Console.Clear();
             AnsiConsole.Markup($"================== \nScore: {Score} \n==================\n");
@@ -29,11 +31,11 @@ public class Game
         }
 
         Console.Clear();
-        AnsiConsole.MarkupLine($"You got {Score}/5 questions correct! \n"
+        AnsiConsole.MarkupLine($"You got {Score}/{_gameSettings.QuestionCount} questions correct! \n"
         + "Press any key to return to the Main menu...");
         Console.ReadLine();
 
-        return new GameResult(Score, _operation);
+        return new GameResult(Score, _operation, _gameSettings.DifficultyLevel);
     }
 
    
@@ -41,7 +43,7 @@ public class Game
     public void AskQuestion(Random rand)
     {
        
-        var question = new MathQuestion(_operation, rand);
+        var question = new MathQuestion(_operation, rand, _gameSettings);
 
         int a = question.FirstNumber;
         int b = question.SecondNumber;

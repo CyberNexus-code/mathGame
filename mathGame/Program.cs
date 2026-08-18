@@ -16,9 +16,9 @@ while (true)
         return;
     }else if(choice == "View Scores")
     {
-        var table = new Table().AddColumn("Operation").AddColumn("Score");
+        var table = new Table().AddColumn("Difficulty").AddColumn("Operation").AddColumn("Score");
 
-        gameResults.ForEach(x => table.AddRow($"{x.Operation}",$"{x.Score}"));
+        gameResults.ForEach(x => table.AddRow($"{x._difficultyLevel}",$"{x._operation}",$"{x._score}"));
 
         AnsiConsole.Write(table);
         AnsiConsole.MarkupLine("Press any key to continue...");
@@ -30,7 +30,9 @@ while (true)
         new SelectionPrompt<Operation>().Title("==================\nMath Game").AddChoices(Enum.GetValues<Operation>())
         );
 
-        var game = new Game(option);
+        var difficulty = AnsiConsole.Prompt(new SelectionPrompt<DifficultyLevel>().Title("Please select your desired level of difficulty").AddChoices(Enum.GetValues<DifficultyLevel>()));
+
+        var game = new Game(option, difficulty);
 
         gameResults.Add(game.Start());
     }

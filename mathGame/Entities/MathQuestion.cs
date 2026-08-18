@@ -6,10 +6,12 @@ public class MathQuestion
     public int FirstNumber {get; private set;}
     public int SecondNumber {get; private set;}
     public string Symbol {get; private set;} = string.Empty;
-    public MathQuestion(Operation operation, Random rand)
+    public GameSettings Gamesettings {get; private set;} 
+    public MathQuestion(Operation operation, Random rand, GameSettings gameSettings)
     {
         _operation = operation;
         _rand = rand;
+        Gamesettings = gameSettings;
         GenerateNumbers();
         CalculateAnswer(FirstNumber, SecondNumber);
     }
@@ -29,13 +31,18 @@ public class MathQuestion
 
     private void GenerateNumbers()
     {
-        FirstNumber = _rand.Next(0, 101);
-        SecondNumber = _rand.Next(1, 100);
+        FirstNumber = _rand.Next(Gamesettings.MinNumber, Gamesettings.MaxNumber + 1);
+        SecondNumber = _rand.Next(Gamesettings.MinNumber, Gamesettings.MaxNumber + 1);
 
         while(_operation == Operation.Division && FirstNumber % SecondNumber != 0)
         {
-            FirstNumber = _rand.Next(0, 101);
-            SecondNumber = _rand.Next(1, 100);
+            FirstNumber = _rand.Next(Gamesettings.MinNumber, Gamesettings.MaxNumber + 1);
+            SecondNumber = _rand.Next(Gamesettings.MinNumber, Gamesettings.MaxNumber + 1);
+        }
+
+        while(_operation == Operation.Subtraction && Gamesettings.DifficultyLevel != DifficultyLevel.Hard && FirstNumber < SecondNumber)
+        {
+            FirstNumber = _rand.Next(Gamesettings.MinNumber, Gamesettings.MaxNumber + 1);
         }
     }
 

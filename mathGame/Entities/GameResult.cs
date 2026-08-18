@@ -1,11 +1,13 @@
 public class GameResult
 {
-    public int Score {get; private set;}
-    public Operation Operation {get; private set;}
-    public GameResult(int score, Operation operation)
+    public readonly int _score;
+    public readonly Operation _operation;
+    public readonly DifficultyLevel _difficultyLevel;
+    public GameResult(int score, Operation operation, DifficultyLevel difficultyLevel)
     {
-        Score = score;
-        Operation = operation;
+        _score = score;
+        _operation = operation;
+        _difficultyLevel = difficultyLevel;
     }
 
 }
