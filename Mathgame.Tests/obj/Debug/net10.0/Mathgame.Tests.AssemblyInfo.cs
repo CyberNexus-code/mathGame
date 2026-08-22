@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Mathgame.Tests")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+820050c55e657eb371b8f87cd8e42ea9f1cfc46c")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ad4a11a5e8bea8cc727d0f63c1ef81b39228aa01")]
 [assembly: System.Reflection.AssemblyProductAttribute("Mathgame.Tests")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Mathgame.Tests")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

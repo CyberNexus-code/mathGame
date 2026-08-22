@@ -1,13 +1,14 @@
 public class GameResult
 {
     public readonly int _score;
-    public readonly Operation _operation;
+    public readonly string _operation;
     public readonly DifficultyLevel _difficultyLevel;
-    public GameResult(int score, Operation operation, DifficultyLevel difficultyLevel)
+    public readonly TimeSpan _duration;
+    public GameResult(int score, string mode, DifficultyLevel difficultyLevel, TimeSpan duration)
     {
         _score = score;
-        _operation = operation;
+        _operation = mode;
         _difficultyLevel = difficultyLevel;
+        _duration = duration;
     }
-
 }

@@ -18,7 +18,6 @@ public class MathQuestion
 
     private void CalculateAnswer(int a, int b)
     {
-
         (Answer, Symbol) = _operation switch{
             Operation.Addition => (a + b, "+"),
             Operation.Subtraction => (a - b, "-"),
@@ -26,7 +25,6 @@ public class MathQuestion
             Operation.Division => (a / b, "/"),
             _=> throw new ArgumentOutOfRangeException()
         };
-
     }
 
     private void GenerateNumbers()
